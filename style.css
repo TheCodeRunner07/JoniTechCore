@@ -138,4 +138,38 @@ html,body{height:100%;margin:0;background:var(--bg);color:#eaf6ff}
 }
 
 
+/* Stil bazë për desktop */
+.container {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Për ekrane të vogla (mobile) */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    flex-direction: column; /* kolonë në vend të rreshtit */
+  }
+
+  .card {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
 
